@@ -1,0 +1,14 @@
+{
+  "name": "tutorial-demo",
+  "version": "1.0.0",
+  "description": "Notenrechner als Übungsprojekt für das Tutorial Git & GitHub im Team",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "lint": "htmlhint index.html"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.9.2"
+  }
+}
